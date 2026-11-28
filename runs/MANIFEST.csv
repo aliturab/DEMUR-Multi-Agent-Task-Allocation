@@ -1,0 +1,10 @@
+run,kind,rule,condition,seed,rounds,tau,audit_probability
+A-s42,simulated,single-reading rule,"primary stress (sigma 0.20, tau 0.05)",42,300,0.05,0.3
+A010-s42,simulated,single-reading rule,assumed readings (sigma 0.10),42,200,0.05,0.3
+B-s42-rerun,simulated,DEMUR,"primary stress (sigma 0.20, tau 0.05)",42,300,0.05,0.3
+C-s42,simulated,evidence rule with removal,"primary stress (sigma 0.20, tau 0.05)",42,300,0.05,0.3
+G-rec-s42,simulated,DEMUR,assumed readings (sigma 0.10),42,200,0.05,0.3
+G-norec-s42,simulated,evidence rule with removal,assumed readings (sigma 0.10),42,200,0.05,0.3
+H020-A-s42,llm,single-reading rule,"primary stress (sigma 0.20, tau 0.05)",42,300,0.05,0.3
+H020-B-s42,llm,DEMUR,"primary stress (sigma 0.20, tau 0.05)",42,300,0.05,0.3
+H020-C-s42,llm,evidence rule with removal,"primary stress (sigma 0.20, tau 0.05)",42,300,0.05,0.3

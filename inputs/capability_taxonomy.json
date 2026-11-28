@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "description": "IEEE TNSE Table IV — ten capability tags for agent profiling (paper wording). On-chain `submitTask` uses `bytes32` tags; each slug maps to keccak256(utf8(\"blockmas/cap/<slug>\")).",
+  "paper_section": "TABLE IV — CAPABILITY TAG TAXONOMY USED FOR AGENT PROFILING",
+  "tag_encoding": "bytes32 = keccak256(utf8(\"blockmas/cap/<slug>\")) — register agents and submit tasks with these hex values when simulating.",
+  "tags": [
+    {
+      "slug": "tag_01_object_recognition",
+      "paper_index": 1,
+      "paper_symbol": "Tag₁",
+      "label": "Object recognition and classification",
+      "keywords": ["recognize", "classify", "identify", "object", "pick up", "alarm clock", "clock", "knife", "mug"],
+      "bytes32_hex": "0x046a74b4197b5c2cae49ea39e2e5a7e9607170e67e5891301b1f8c140b55d247"
+    },
+    {
+      "slug": "tag_02_spatial_reasoning",
+      "paper_index": 2,
+      "paper_symbol": "Tag₂",
+      "label": "Spatial reasoning and planning",
+      "keywords": ["left", "right", "face", "dresser", "counter", "position", "beside", "near", "spatial"],
+      "bytes32_hex": "0x69a903bb391b7e39afccfc8df9a9542cf8cfa4e56da985bdacf3d862abac4b9e"
+    },
+    {
+      "slug": "tag_03_language_instruction_parsing",
+      "paper_index": 3,
+      "paper_symbol": "Tag₃",
+      "label": "Language understanding (instruction parsing)",
+      "keywords": ["instruction", "task", "parse", "natural language", "command"],
+      "bytes32_hex": "0x441b8aa8c8f3add8b58264a620d603a0886867ba215a4390836c628fa0bc7944"
+    },
+    {
+      "slug": "tag_04_grasping_manipulation",
+      "paper_index": 4,
+      "paper_symbol": "Tag₄",
+      "label": "Grasping and manipulation",
+      "keywords": ["pick", "place", "grasp", "manipulate", "put", "carry", "grab", "slice", "cut", "pour", "wipe", "clean"],
+      "bytes32_hex": "0xb932350b9b14f6bce4b9e6f0e7812a38fa3fe2bec56d0c0abb7ae3f603990887"
+    },
+    {
+      "slug": "tag_05_path_planning_navigation",
+      "paper_index": 5,
+      "paper_symbol": "Tag₅",
+      "label": "Path planning and navigation",
+      "keywords": ["walk", "go to", "navigate", "turn", "move", "path", "room", "drawer", "cabinet"],
+      "bytes32_hex": "0x51b63f693583aa72c19f666db53e2a3a7851142defb3846853f4b2f7bd8972cc"
+    },
+    {
+      "slug": "tag_06_scene_understanding_layout",
+      "paper_index": 6,
+      "paper_symbol": "Tag₆",
+      "label": "Scene understanding (layout/context extraction)",
+      "keywords": ["scene", "layout", "context", "receptacle", "sink", "counter", "look", "examine", "inspect"],
+      "bytes32_hex": "0x16d2be0eb4e605801f55e03ac4c5ee893358626e9524d559b1329808f2dbafaf"
+    },
+    {
+      "slug": "tag_07_task_decomposition_sequencing",
+      "paper_index": 7,
+      "paper_symbol": "Tag₇",
+      "label": "Task decomposition and sequencing",
+      "keywords": ["then", "after", "first", "next", "finally", "steps", "sequence", "multiple", "two"],
+      "bytes32_hex": "0xe4ecd4be942887023f8aa945f1255b83845f8b6dd45fb15cdf5c078b6a5c9603"
+    },
+    {
+      "slug": "tag_08_temporal_reasoning",
+      "paper_index": 8,
+      "paper_symbol": "Tag₈",
+      "label": "Temporal reasoning (event ordering, not deadlines)",
+      "keywords": ["order", "before", "after", "then", "sequence", "timing", "event"],
+      "bytes32_hex": "0xa1eafb5ee253a736624bba7adf39048ec57ff72cbfe66490c3d93329150265b1"
+    },
+    {
+      "slug": "tag_09_knowledge_grounding",
+      "paper_index": 9,
+      "paper_symbol": "Tag₉",
+      "label": "Knowledge grounding (external inference)",
+      "keywords": ["ground", "knowledge", "infer", "common sense", "external"],
+      "bytes32_hex": "0xea7108875765ce3ccc0b5a3ab1d3503777cb26a719e5db5d130b35b227432897"
+    },
+    {
+      "slug": "tag_10_environment_api_actuators",
+      "paper_index": 10,
+      "paper_symbol": "Tag₁₀",
+      "label": "Environment interaction via API calls or actuators",
+      "keywords": ["toggle", "switch", "lamp", "light", "microwave", "fridge", "heat", "cool", "appliance", "turn on", "turn off", "API", "actuator"],
+      "bytes32_hex": "0xe8b5920cc6205375faff19652b51bedb745c34bb4b69ee5b8e186e2ac5e6fbf4"
+    }
+  ]
+}

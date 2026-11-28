@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blockmas.local/schemas/task_corpus.schema.json",
+  "title": "BlockMAS task corpus (ALFRED-derived or sample)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["corpus_task_index", "source", "instruction", "required_capability_slugs", "required_tags_bytes32"],
+    "properties": {
+      "corpus_task_index": { "type": "integer", "minimum": 1 },
+      "source": {
+        "type": "object",
+        "required": ["dataset"],
+        "properties": {
+          "dataset": { "type": "string", "enum": ["alfred", "sample"] },
+          "traj_relpath": { "type": "string" },
+          "task_type": { "type": "string" },
+          "original_task_id": { "type": "string" },
+          "subset_rule": { "type": "string", "description": "Audit note: how this row entered the corpus (e.g. lexicographic slice)." }
+        }
+      },
+      "instruction": {
+        "type": "object",
+        "required": ["task_desc"],
+        "properties": {
+          "task_desc": { "type": "string" },
+          "high_descs": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "required_capability_slugs": {
+        "type": "array",
+        "items": { "type": "string" },
+        "minItems": 1,
+        "maxItems": 32
+      },
+      "required_tags_bytes32": {
+        "type": "array",
+        "items": { "type": "string", "pattern": "^0x[0-9a-fA-F]{64}$" },
+        "minItems": 1
+      },
+      "simulation_defaults": {
+        "type": "object",
+        "properties": {
+          "reward": { "type": "integer", "minimum": 0 },
+          "deadline_seconds_from_submit": { "type": "integer", "minimum": 1 }
+        }
+      }
+    }
+  }
+}
